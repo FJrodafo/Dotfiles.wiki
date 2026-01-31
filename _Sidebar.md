@@ -1,10 +1,10 @@
 # Dotfiles Wiki
 
 - [Home](https://github.com/FJrodafo/Dotfiles/wiki)
-    - [Debian](https://github.com/FJrodafo/Dotfiles/wiki/debian)
-        - [Bookworm](https://github.com/FJrodafo/Dotfiles/wiki/bookworm)
-            - [Install](https://github.com/FJrodafo/Dotfiles/wiki/bookworm-install)
-            - [Keybinds](https://github.com/FJrodafo/Dotfiles/wiki/bookworm-keybinds)
-        - [Trixie](https://github.com/FJrodafo/Dotfiles/wiki/trixie)
-            - [Install](https://github.com/FJrodafo/Dotfiles/wiki/trixie-install)
-            - [Keybinds](https://github.com/FJrodafo/Dotfiles/wiki/trixie-keybinds)
+    - [Debian](https://github.com/FJrodafo/Dotfiles/wiki/Debian)
+        - [Bookworm](https://github.com/FJrodafo/Dotfiles/wiki/Bookworm)
+            - [Install](https://github.com/FJrodafo/Dotfiles/wiki/Bookworm-Install)
+            - [Keybinds](https://github.com/FJrodafo/Dotfiles/wiki/Bookworm-Keybinds)
+        - [Trixie](https://github.com/FJrodafo/Dotfiles/wiki/Trixie)
+            - [Install](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-Install)
+            - [Keybinds](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-Keybinds)
