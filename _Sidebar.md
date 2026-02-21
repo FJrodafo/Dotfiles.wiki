@@ -10,3 +10,4 @@
                 - [Install](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-PC-Install)
                 - [Keybinds](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-PC-Keybinds)
             - [Server](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-Server)
+                - [Install](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-Server-Install)
