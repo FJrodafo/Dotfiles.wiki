@@ -1,1 +1,1 @@
-This file is located at [FJrodafo/Dotfiles](https://github.com/FJrodafo/Dotfiles/blob/main/Configs/Linux/README.md)
+This file is located at [FJrodafo/Dotfiles](https://github.com/FJrodafo/Dotfiles/blob/main/README.md)
