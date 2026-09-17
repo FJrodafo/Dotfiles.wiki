@@ -11,3 +11,5 @@
                 - [Keybinds](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-PC-Keybinds)
             - [Server](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-Server)
                 - [Install](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-Server-Install)
+            - [VM](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-VM)
+                - [Install](https://github.com/FJrodafo/Dotfiles/wiki/Trixie-VM-Install)
